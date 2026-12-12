@@ -37,7 +37,9 @@ Bukti runtime di VM prototipe: Result=success, ExecMainStatus=0, User=vertex-hea
 
 ## Keamanan dan resource (PA3-08)
 - Firewall: UFW aktif, incoming deny, outgoing allow (evidence/PA3-ufw.txt).
-- Port: semua listener TCP hanya di loopback; tidak ada listener dari produk tim. UDP 5353 milik Firefox (mDNS). Bukti: evidence/PA3-ports.txt.
+- Port: semua listener TCP hanya di loopback; tidak ada listener dari produk tim. UDP 5353 milik Firefox dan avahi-daemon (mDNS). Bukti: evidence/PA3-ports.txt.
 - vertex-health: berjalan sebagai user sementara (DynamicUser), Result=success, ExecMainStatus=0, keluaran VERTEX_READY (evidence/PA3-health-journal.log).
-- Resource VM prototipe: RAM terpakai 7.1%, disk 61%, load 0.24 saat service berjalan.
+- Resource VM prototipe: RAM terpakai 7.1% saat boot (13:05) dan sekitar 47% saat desktop dipakai (3,6Gi dari 7,6Gi), disk 61%, load 0.24 saat service berjalan.
 - Batasan yang belum selesai: bukti ini dari VM prototipe PA2; pengujian di VM bersih dan setelah penerapan ulang menunggu starter resmi dan penerapan T06.
+- Uji negatif: lihat bagian PA3-06 (tiga kasus, semuanya exit 2, log di evidence/PA3-negatif-*.log).
+- Pemulihan: kembali ke snapshot VirtualBox pa3-clean; file lama yang diganti recipe ada di folder backup yang dicetak saat apply. Setelah pulih, uji ulang login akun baru, desktop, fitur, dan service.
