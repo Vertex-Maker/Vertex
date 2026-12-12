@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "os_id": "vertex-os",
+  "build_id": "vertex-os-0.1.0-dev1",
+  "service": "vertex-health.service",
+  "root": "/home/vertex/trpl-customos-project/build/team-overlay",
+  "inputs": {
+    "configs/project.env": "163e711258a4af99798b358ac8dbfbfbfa47b0622d3b0561d6d82d1b47bd831b",
+    "branding/team-style.json": "13243a7a6c56d28732b397c09dd909933e8896029469029d0a5504540648f75b",
+    "branding/desktop-profile.json": "6909bd9c514522a8478f148c2edff4ec1006611a9820ee2946f657a9eb6f0463",
+    "tools/team-studio/recipe.py": "ac08c333072a413b2060c498eda501b3e8cf12e4db7caec6960e1576bc4dcd03",
+    "tools/team-studio/studio.py": "440b9fab93fcc8f6496de54318fd9bb272b048af35f059030821e5c3b2c8baa3",
+    "tools/team-studio/team-feature.py": "28af1ebb8a16eb46bf358160eb6ff93bb7dfae8fd6bc2ffae5221477bdd1acdb",
+    "tools/team-studio/feature-menu.sh": "c66ff3fd859902e9d333c2c6a253633be8b93f919f2a2860f9cfd6f10003c811",
+    "tools/team-studio/tests/test-feature.py": "2334a92385eff2ec28e9e60f6de63016efa3d4bcf2bce96537fa2e21c445b803",
+    "tools/team-studio/templates/team-center.py": "0e4e084f26f6c1c48d689d8575db98cc2460998fb5d416988f1385f391e0ac01",
+    "tools/team-studio/templates/team-health.sh": "0e9f64751e4c430e0e88be42b4f5b2e3e26797f535e336a48208a169cd365489",
+    "tools/team-studio/templates/team-session.py": "e833dcc9bfae620ed98caac7ae222ec3fa394c9f753402316a3ad40b73e111cc"
+  },
+  "files": [
+    {
+      "path": "etc/lightdm/lightdm-gtk-greeter.conf.d/50-team-greeter.conf",
+      "mode": 420,
+      "sha256": "5654e1dbe6cfbcd3c5eecf0dd612de05df54abec7761ca343c5dd133cda4e93d"
+    },
+    {
+      "path": "etc/lightdm/lightdm.conf.d/50-team-desktop.conf",
+      "mode": 420,
+      "sha256": "30125bb1275e9dde108227d11dad283659350a10440e67c7c8f3d44a76d95867"
+    },
+    {
+      "path": "etc/profile.d/90-vertex-os-banner.sh",
+      "mode": 420,
+      "sha256": "dc7cb47a1e22afd32178b80f70b74f173d1fe67401e08c771df59af75c39f521"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/panel/launcher-10/vertex-os-welcome.desktop",
+      "mode": 420,
+      "sha256": "c6caea0dce4b7012859f509f1f8db4708bd0971b6d2cf6dbefc1488e5479e247"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/panel/launcher-7/vertex-os-center.desktop",
+      "mode": 420,
+      "sha256": "c14bf2f5242e9f68896a92f722ac604fc0b36e8e5223e0975488adcb738da1c9"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/panel/launcher-8/vertex-os-terminal.desktop",
+      "mode": 420,
+      "sha256": "9d675129d88de639c46104d0236d2a3a47fad1a316d537198606a04cce636a44"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/panel/launcher-9/vertex-os-files.desktop",
+      "mode": 420,
+      "sha256": "25ec13dd415ded9186327c45843dc251fa635dd289dc092e488754e0d9cd6954"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/terminal/terminalrc",
+      "mode": 420,
+      "sha256": "6255395cfd462ee2102841ca92ae6ff5a025f9b32afa1ce547cbdf3d0a3d24ae"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-panel.xml",
+      "mode": 420,
+      "sha256": "0d10130423095d767e2b2e44691b77d64a0b8629b6d88a404bab455102eb0baa"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/xfwm4.xml",
+      "mode": 420,
+      "sha256": "216d5f6d7fa37ea1d03444b58f62cb3cbd34decde7c9f694dedf18b2d43d34be"
+    },
+    {
+      "path": "etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/xsettings.xml",
+      "mode": 420,
+      "sha256": "fcf997577c537e59812942ab703dc083eb4583b2e37b46c65cbd588b92dd8b96"
+    },
+    {
+      "path": "etc/systemd/system/vertex-health.service",
+      "mode": 420,
+      "sha256": "422c2dcb093c96b9c01db6de1bf1d17ea0e753989032d1d4639c0d0df469e2c0"
+    },
+    {
+      "path": "etc/trpl-custom-os-release",
+      "mode": 420,
+      "sha256": "331171483a1c5b475098cdfcf61822438f60e04bf7a7b0f24bf07ada60ccb379"
+    },
+    {
+      "path": "etc/vertex-os/policy.txt",
+      "mode": 420,
+      "sha256": "e7fdf1a27638fc162c49b9b05d5f097015df7dd9df9c763b4d1e6d636cdcb78e"
+    },
+    {
+      "path": "etc/xdg/autostart/vertex-os-session.desktop",
+      "mode": 420,
+      "sha256": "21a1efaecd62713edf41c8840be40343362f1e53b52e3f5bbbab5ed0946194d4"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/feature-menu.sh",
+      "mode": 493,
+      "sha256": "c66ff3fd859902e9d333c2c6a253633be8b93f919f2a2860f9cfd6f10003c811"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/feature-self-test",
+      "mode": 493,
+      "sha256": "7a9ea9895bceb05c8ade5f60e0e5a06e1a9fbf02814d35140cb8a1af36e276df"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/team-center",
+      "mode": 493,
+      "sha256": "0e4e084f26f6c1c48d689d8575db98cc2460998fb5d416988f1385f391e0ac01"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/team-feature.py",
+      "mode": 493,
+      "sha256": "28af1ebb8a16eb46bf358160eb6ff93bb7dfae8fd6bc2ffae5221477bdd1acdb"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/team-health",
+      "mode": 493,
+      "sha256": "b45fc2a102a87ad5a2c4ca8964fe281516cc203f5a4cbc30f934a2b94bbd83bf"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/team-session",
+      "mode": 493,
+      "sha256": "e833dcc9bfae620ed98caac7ae222ec3fa394c9f753402316a3ad40b73e111cc"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/tests/test-feature.py",
+      "mode": 420,
+      "sha256": "2334a92385eff2ec28e9e60f6de63016efa3d4bcf2bce96537fa2e21c445b803"
+    },
+    {
+      "path": "usr/local/lib/vertex-os/ui.json",
+      "mode": 420,
+      "sha256": "277fd913b491b664313e0e57b78bd7a33a9a5db36951a563e5390e173d2ce834"
+    },
+    {
+      "path": "usr/share/applications/vertex-os-center.desktop",
+      "mode": 420,
+      "sha256": "c14bf2f5242e9f68896a92f722ac604fc0b36e8e5223e0975488adcb738da1c9"
+    },
+    {
+      "path": "usr/share/applications/vertex-os-files.desktop",
+      "mode": 420,
+      "sha256": "25ec13dd415ded9186327c45843dc251fa635dd289dc092e488754e0d9cd6954"
+    },
+    {
+      "path": "usr/share/applications/vertex-os-terminal.desktop",
+      "mode": 420,
+      "sha256": "9d675129d88de639c46104d0236d2a3a47fad1a316d537198606a04cce636a44"
+    },
+    {
+      "path": "usr/share/applications/vertex-os-welcome.desktop",
+      "mode": 420,
+      "sha256": "c6caea0dce4b7012859f509f1f8db4708bd0971b6d2cf6dbefc1488e5479e247"
+    },
+    {
+      "path": "usr/share/backgrounds/vertex-os-wallpaper.png",
+      "mode": 420,
+      "sha256": "b6d149aa657ed2e66b7934ef443e56dcda527634265cd87914be8f3eea769961"
+    },
+    {
+      "path": "usr/share/pixmaps/vertex-os.svg",
+      "mode": 420,
+      "sha256": "7af607af82ab87e4955a8f1256c0d3704e05c3833b68639092729a3c48354900"
+    },
+    {
+      "path": "usr/share/plymouth/themes/vertex-os/logo.png",
+      "mode": 420,
+      "sha256": "c905f20af7b3122e6caf9a550c97d740c8773c4db862eac9635f446c4ee8c949"
+    },
+    {
+      "path": "usr/share/plymouth/themes/vertex-os/splash.script",
+      "mode": 420,
+      "sha256": "0281cea7619f8811da608fe8ea9a27663154e754308cf3553e838c9b861f5a2b"
+    },
+    {
+      "path": "usr/share/plymouth/themes/vertex-os/vertex-os.plymouth",
+      "mode": 420,
+      "sha256": "7dcc76fc126b5d32bec5f1b68ddfd7353d3831e932a5de7443442c4950fec981"
+    },
+    {
+      "path": "usr/share/vertex-os/banner.txt",
+      "mode": 420,
+      "sha256": "806cd2499ccd53bdc662c2b2ea4879f867960b9c6dac23da44997f9e047145c3"
+    },
+    {
+      "path": "usr/share/vertex-os/guide.html",
+      "mode": 420,
+      "sha256": "16f8c49f8a6e0e688c876c06cccd0534bf9d876e27dc31c8a1752c8a9265820e"
+    },
+    {
+      "path": "usr/share/vertex-os/logo.svg",
+      "mode": 420,
+      "sha256": "7af607af82ab87e4955a8f1256c0d3704e05c3833b68639092729a3c48354900"
+    },
+    {
+      "path": "usr/share/vertex-os/welcome.html",
+      "mode": 420,
+      "sha256": "08449055f99440030c310fec2350d065457b62aabaaf87f27686fcb3fce83fce"
+    },
+    {
+      "path": "var/lib/vertex-os/README",
+      "mode": 420,
+      "sha256": "f97f20db3771734cbdd07c9726ef696ad3327d25835e754a144d35dc8c6243df"
+    }
+  ]
+}

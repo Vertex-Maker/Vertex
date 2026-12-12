@@ -1,0 +1,5 @@
++------------------------------------------------------+
+| VT  Vertex OS
+| VertexOS / 0.1.0
+| Untuk membantu gamers dalam meningkatkan pengalaman bermain
++------------------------------------------------------+

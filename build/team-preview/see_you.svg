@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1920" height="1080"
+     viewBox="0 0 1920 1080">
+
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a000ff"/>
+      <stop offset="50%" stop-color="#650d9"/>
+      <stop offset="100%" stop-color="#18002f"/>
+    </linearGradient>
+
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16002e"/>
+      <stop offset="50%" stop-color="#050008"/>
+      <stop offset="100%" stop-color="#100020"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#030006"/>
+
+  <!-- Top left geometric panels -->
+  <path d="M0 0 H470 L340 130 H160 L0 320 Z"
+        fill="url(#purple)"/>
+
+  <path d="M0 280 L250 30 H390 L120 300 H0 Z"
+        fill="#17002e"/>
+
+  <path d="M0 430 L470 0"
+        stroke="#a000ff" stroke-width="5"
+        fill="none" filter="url(#glow)"/>
+
+  <path d="M0 430 L470 0"
+        stroke="#8b00ff" stroke-width="3"
+        fill="none"/>
+
+  <!-- Top decorative lines -->
+  <path d="M350 0 L250 110 H520 L650 0"
+        stroke="#7000d9" stroke-width="3"
+        fill="none"/>
+
+  <!-- Bottom left panels -->
+  <path d="M0 1080 L0 850 L350 520 H570 L200 900 L120 1080 Z"
+        fill="url(#dark)"/>
+
+  <path d="M0 1080 L260 820 H420 L160 1080 Z"
+        fill="#250044"/>
+
+  <path d="M0 1080 L350 730"
+        stroke="#8500ff" stroke-width="4"
+        fill="none"/>
+
+  <!-- Right geometric panels -->
+  <path d="M1920 390 L1550 760 H1370 L1740 390 Z"
+        fill="#17002e"/>
+
+  <path d="M1920 470 L1530 860 H1370 L1760 470 Z"
+        fill="url(#purple)"/>
+
+  <path d="M1920 500 L1510 910"
+        stroke="#a000ff" stroke-width="5"
+        fill="none" filter="url(#glow)"/>
+
+  <path d="M1920 500 L1510 910"
+        stroke="#9700ff" stroke-width="3"
+        fill="none"/>
+
+  <!-- Bottom right panels -->
+  <path d="M1920 650 L1480 1080 H1200 L1630 650 Z"
+        fill="#19002f"/>
+
+  <path d="M1920 760 L1600 1080 H1350 L1670 760 Z"
+        fill="url(#purple)"/>
+
+  <path d="M1920 850 L1690 1080"
+        stroke="#a000ff" stroke-width="4"
+        fill="none"/>
+
+  <!-- Upper right details -->
+  <path d="M1920 0 L1600 320 H1450 L1770 0"
+        fill="#100020"/>
+
+  <path d="M1920 80 L1660 340"
+        stroke="#6500cc" stroke-width="3"
+        fill="none"/>
+
+  <!-- Purple accent stripes -->
+  <g fill="#8500ff">
+    <path d="M1590 150 L1630 150 L1600 190 L1560 190 Z"/>
+    <path d="M1650 150 L1690 150 L1660 190 L1620 190 Z"/>
+    <path d="M1710 150 L1750 150 L1720 190 L1680 190 Z"/>
+    <path d="M1770 150 L1810 150 L1780 190 L1740 190 Z"/>
+
+    <path d="M50 710 L90 710 L60 750 L20 750 Z"/>
+    <path d="M110 710 L150 710 L120 750 L80 750 Z"/>
+    <path d="M170 710 L210 710 L180 750 L140 750 Z"/>
+    <path d="M230 710 L270 710 L240 750 L200 750 Z"/>
+  </g>
+
+  <!-- Central dark space -->
+  <rect x="500" y="250" width="920" height="580"
+        fill="#030006" opacity="0.45"/>
+  <text x="750" y="550" fill="#854aaf" font-family="sans-serif" font-size="90" font-weight="700">See You</text>
+</svg>

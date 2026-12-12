@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Vertex OS
+Description=Tema latihan tim
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/vertex-os
+ScriptFile=/usr/share/plymouth/themes/vertex-os/splash.script

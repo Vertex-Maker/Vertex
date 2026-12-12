@@ -1,0 +1,5 @@
+OS_NAME=Vertex OS
+OS_ID=vertex-os
+OS_VERSION=0.1.0
+BUILD_CHANNEL=development
+BUILD_ID=vertex-os-0.1.0-dev1

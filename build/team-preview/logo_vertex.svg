@@ -1,0 +1,41 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080">
+
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8500ff"/>
+      <stop offset="100%" stop-color="#180044"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#121212"/>
+
+  <!-- Logo Hexagon -->
+  <path d="
+    M900 130 L1180 290
+    L1180 590 L900 750
+    L620 590 L620 340
+    L690 300 L690 550
+    L900 670 L1110 550
+    L1110 330 L900 210
+    L770 285 Z"
+    fill="url(#purple)"/>
+
+  <!-- Logo V -->
+  <path d="
+    M770 285 L900 510
+    L1010 345 L1070 385
+    L900 620 L700 300 Z"
+    fill="url(#purple)"/>
+
+<text x="908" y="900"
+      text-anchor="middle"
+      font-family="Arial, sans-serif"
+      font-size="140"
+      font-weight="700"
+      font-style="normal"
+      letter-spacing="15"
+      textLength="850"
+      lengthAdjust="spacingAndGlyphs"
+      fill="#5B03C4">VERTEX</text>
+
+</svg>

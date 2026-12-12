@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Vertex OS Welcome
+Exec=xdg-open /usr/share/vertex-os/welcome.html
+Icon=vertex-os
+Terminal=false
+Categories=Utility;

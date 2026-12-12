@@ -1,0 +1,16 @@
+{
+  "team": "VertexOS",
+  "mark": "VT",
+  "audience": "Gamers",
+  "mission": "Untuk membantu gamers dalam meningkatkan pengalaman bermain",
+  "background": "#19002F",
+  "foreground": "#FFFFFF",
+  "accent": "#4C00B0",
+  "pattern": "orbit",
+  "actions": [
+  	"Optimalkan Performa", 
+  	"Atur Mode Game", 
+  	"Boost Frame dan Respons"
+  	]
+}
+

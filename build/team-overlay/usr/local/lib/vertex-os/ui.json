@@ -1,0 +1,10 @@
+{
+  "id": "vertex-os",
+  "name": "Vertex OS",
+  "build": "vertex-os-0.1.0-dev1",
+  "mission": "Untuk membantu gamers dalam meningkatkan pengalaman bermain",
+  "wallpaper": "/usr/share/backgrounds/vertex-os-wallpaper.png",
+  "welcome": "/usr/share/vertex-os/welcome.html",
+  "profile_revision": "1",
+  "first_login_welcome": true
+}
