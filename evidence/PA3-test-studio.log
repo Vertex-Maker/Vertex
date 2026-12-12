@@ -1,0 +1,33 @@
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.026s
+
+OK
++------------------------------------------------------+
+| VT  Vertex OS
+| Vertex / 0.1.0
+| Untuk membantu gamers dalam meningkatkan pengalaman bermain
++------------------------------------------------------+
+Keluaran: /tmp/tmp_8doh9kj/build/team-preview
+Tidak ada perubahan pada sistem operasi.
++------------------------------------------------------+
+| VT  Vertex OS
+| Vertex / 0.1.0
+| Untuk membantu gamers dalam meningkatkan pengalaman bermain
++------------------------------------------------------+
+Keluaran: /tmp/tmpfelq9dc3/build/team-preview
+Tidak ada perubahan pada sistem operasi.
++------------------------------------------------------+
+| VT  Vertex OS
+| Vertex / 0.1.0
+| Untuk membantu gamers dalam meningkatkan pengalaman bermain
++------------------------------------------------------+
+Keluaran: /tmp/tmpfelq9dc3/build/team-preview
+Tidak ada perubahan pada sistem operasi.
++------------------------------------------------------+
+| VT  Vertex OS
+| Vertex / 0.1.0
+| <script>alert(1)</script> & Untuk membantu gamers dalam meningkatkan pengalaman bermain
++------------------------------------------------------+
+Keluaran: /tmp/tmp3anb4_d0/build/team-preview
+Tidak ada perubahan pada sistem operasi.

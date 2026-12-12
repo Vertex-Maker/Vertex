@@ -1,0 +1,13 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+{
+  "folder": "/tmp/tmpca3_p6q1",
+  "count": 1,
+  "files": [
+    "materi.txt"
+  ]
+}
+WORKSPACE=/tmp/tmpfbemlwf8/work/latihan-01
