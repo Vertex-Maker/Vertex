@@ -6,3 +6,18 @@ Temuan: splash_screen.svg ada di overlay tapi tidak dibuat generator dan tidak a
 - Pemeriksaan data pribadi: grep '/home/|vertex@|monitor' pada profil menghasilkan nol temuan.
 - Tidak diekspor: cache sesi, profil browser, keyring, kunci SSH, riwayat shell, seluruh home akun desain.
 - Wallpaper diterapkan oleh team-session pada sesi pengguna, bukan lewat xfconf-query sebagai root.
+
+## Kebijakan pengguna baru dan lama (PA3-03)
+Default produk (dipasang ke akun baru lewat /etc/skel dan autostart):
+1. Launcher produk di panel: Vertex Center, Terminal, Files, Welcome (launcher 7 sampai 10).
+2. Identitas tampilan: banner shell Vertex OS, tema dan ikon, wallpaper default.
+3. Konfigurasi terminal dan window manager bawaan produk (terminalrc dan xfwm4.xml).
+
+Boleh diubah pengguna:
+1. Ukuran dan posisi panel.
+2. Wallpaper pilihan pribadi (tidak ditimpa ulang saat login).
+3. Font dan warna terminal.
+
+Kebijakan pengulangan: pembaruan produk hanya memperbarui default untuk akun baru. Akun lama dipertahankan; migrasi dilakukan manual dengan backup dan review.
+Identitas tim tetap terjaga karena launcher fitur, banner, dan nama produk menjadi default, sedangkan penyesuaian visual tidak mengubah identitas itu.
+Bukti kode: team-session memakai marker state profile-<profile_revision> (baris 14 sampai 15, 30) sehingga wallpaper pengguna tidak ditimpa tiap login. Menaikkan profile_revision akan menerapkan ulang default wallpaper dan harus dibahas dulu dampaknya.
