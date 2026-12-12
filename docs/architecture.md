@@ -28,3 +28,9 @@ Dijalankan di salinan repo (/tmp), repo asli tidak diubah. Semua keluar dengan e
 2. wallpaper.png diganti teks biasa: ditolak, "wallpaper.png bukan PNG".
 3. File overlay diubah setelah prepare: plan menolak, "Source berubah setelah prepare: etc/trpl-custom-os-release".
 Log lengkap: evidence/PA3-negatif-*.log.
+
+## Source service (PA3, T09)
+Source acuan service tetap template/generator yang dipakai recipe. configs/systemd/vertex-health.service dan services/vertex-health.sh adalah salinan hasil prepare untuk review, bukan source kedua yang diedit manual.
+Keputusan privilege: DynamicUser=yes, NoNewPrivileges=yes, ProtectSystem=strict, ProtectHome=yes, PrivateTmp=yes. Service tidak membuka port jaringan.
+Pemeriksaan tulis: services/vertex-health.sh tidak menulis ke disk (satu-satunya redirect hanya ke /dev/null), sehingga ProtectSystem=strict tidak memerlukan ReadWritePaths.
+Bukti runtime di VM prototipe: Result=success, ExecMainStatus=0, User=vertex-health (evidence/PA3-health-privilege.txt).

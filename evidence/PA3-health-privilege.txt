@@ -1,0 +1,5 @@
+Result=success
+ExecMainStatus=0
+User=vertex-health
+ProtectSystem=strict
+NoNewPrivileges=yes
