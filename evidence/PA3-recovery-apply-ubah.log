@@ -1,0 +1,3 @@
+PERINGATAN: boot BIOS/Legacy, lanjut karena mode vm
+APPLIED changed=4 backup=/var/backups/vertex-os/20261212T102733574614Z
+Aktivasi service/firewall/Plymouth dan pengujian dilakukan pada langkah modul berikutnya.
