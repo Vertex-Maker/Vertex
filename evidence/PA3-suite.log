@@ -1,0 +1,50 @@
+Sab 12 Des 2026 16:34:39 WIB
+== tests/test-feature.py
+Traceback (most recent call last):
+  File "/home/vertex/trpl-customos-project/tests/test-feature.py", line 9, in <module>
+    spec.loader.exec_module(feature)
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1128, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1186, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/home/vertex/trpl-customos-project/team-feature.py'
+exit=1
+== tests/test-recipe.py
+Traceback (most recent call last):
+  File "/home/vertex/trpl-customos-project/tests/test-recipe.py", line 14, in <module>
+    recipe=importlib.util.module_from_spec(spec);spec.loader.exec_module(recipe)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1128, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1186, in get_data
+FileNotFoundError: [Errno 2] No such file or directory: '/home/vertex/trpl-customos-project/recipe.py'
+exit=1
+== tests/test-studio.py
+  File "/home/vertex/trpl-customos-project/tests/test-studio.py", line 27
+    background='#19002f', foreground='##FFFFFF', accent='#4C00B0',
+IndentationError: unexpected indent
+exit=1
+== custom-test
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+{
+  "folder": "/tmp/tmpmz38b99x",
+  "count": 1,
+  "files": [
+    "materi.txt"
+  ]
+}
+WORKSPACE=/tmp/tmp3ofsoi40/work/latihan-01
+PASS REQ-APP-01: tes fitur lulus
+{
+  "folder": "/tmp/tmp0cetg7wk",
+  "count": 0,
+  "files": []
+}
+PASS KASUS-TIM: folder kosong
+exit=0
+== service
+enabled
+active

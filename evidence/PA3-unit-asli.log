@@ -1,0 +1,18 @@
+== tools/team-studio/tests/test-feature.py
+    "materi.txt"
+  ]
+}
+WORKSPACE=/tmp/tmp_vw9lpsk/work/latihan-01
+exit=0
+== tools/team-studio/tests/test-recipe.py
++------------------------------------------------------+
+Keluaran: /tmp/tmp5n0z7c40/project/build/team-preview
+Tidak ada perubahan pada sistem operasi.
+PREPARED 37 files: /tmp/tmp5n0z7c40/project/build/team-overlay
+exit=0
+== tools/team-studio/tests/test-studio.py
+| <script>alert(1)</script> & Untuk membantu gamers dalam meningkatkan pengalaman bermain
++------------------------------------------------------+
+Keluaran: /tmp/tmp99kxq03m/build/team-preview
+Tidak ada perubahan pada sistem operasi.
+exit=0

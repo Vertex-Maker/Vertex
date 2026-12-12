@@ -1,0 +1,20 @@
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+{
+  "folder": "/tmp/tmpbe_9zpn7",
+  "count": 1,
+  "files": [
+    "materi.txt"
+  ]
+}
+WORKSPACE=/tmp/tmp6bhrq23t/work/latihan-01
+PASS REQ-APP-01: tes fitur lulus
+{
+  "folder": "/tmp/tmpgkdczrvn",
+  "count": 0,
+  "files": []
+}
+PASS KASUS-TIM: folder kosong
