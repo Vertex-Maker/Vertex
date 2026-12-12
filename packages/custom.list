@@ -1,1 +1,17 @@
-ufw                 # firewall, kebijakan incoming mengikuti starter
+# Daftar paket produk Vertex OS (nama paket  # alasan)
+xfce4              # desktop utama (tanpa GNOME)
+xfce4-panel        # panel dan launcher produk
+xfce4-session      # sesi dan autostart team-session
+xfce4-settings     # xfconf, tema, dan Appearance
+xfce4-terminal     # terminal bawaan, memakai terminalrc dari skel
+xfdesktop4         # pengelola wallpaper desktop
+xfwm4              # window manager (xfwm4.xml di skel)
+thunar             # file manager untuk launcher Files
+lightdm            # layar login
+lightdm-gtk-greeter # greeter dengan background Vertex
+plymouth           # splash saat boot
+plymouth-themes    # basis tema splash vertex-os
+zenity             # dialog antarmuka fitur (team-center.py)
+python3            # recipe.py, studio.py, dan fitur tim
+inkscape           # ekspor SVG ke PNG (wallpaper dan logo)
+ufw                # firewall, kebijakan incoming mengikuti starter
