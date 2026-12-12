@@ -34,3 +34,10 @@ Source acuan service tetap template/generator yang dipakai recipe. configs/syste
 Keputusan privilege: DynamicUser=yes, NoNewPrivileges=yes, ProtectSystem=strict, ProtectHome=yes, PrivateTmp=yes. Service tidak membuka port jaringan.
 Pemeriksaan tulis: services/vertex-health.sh tidak menulis ke disk (satu-satunya redirect hanya ke /dev/null), sehingga ProtectSystem=strict tidak memerlukan ReadWritePaths.
 Bukti runtime di VM prototipe: Result=success, ExecMainStatus=0, User=vertex-health (evidence/PA3-health-privilege.txt).
+
+## Keamanan dan resource (PA3-08)
+- Firewall: UFW aktif, incoming deny, outgoing allow (evidence/PA3-ufw.txt).
+- Port: semua listener TCP hanya di loopback; tidak ada listener dari produk tim. UDP 5353 milik Firefox (mDNS). Bukti: evidence/PA3-ports.txt.
+- vertex-health: berjalan sebagai user sementara (DynamicUser), Result=success, ExecMainStatus=0, keluaran VERTEX_READY (evidence/PA3-health-journal.log).
+- Resource VM prototipe: RAM terpakai 7.1%, disk 61%, load 0.24 saat service berjalan.
+- Batasan yang belum selesai: bukti ini dari VM prototipe PA2; pengujian di VM bersih dan setelah penerapan ulang menunggu starter resmi dan penerapan T06.

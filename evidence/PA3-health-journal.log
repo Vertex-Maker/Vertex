@@ -1,0 +1,8 @@
+Des 12 13:05:11 vertex-os-dev systemd[1]: Starting vertex-health.service - Vertex OS readiness and resource report...
+Des 12 13:05:12 vertex-os-dev team-health[957]: CPU_LOAD_1M=0.24
+Des 12 13:05:12 vertex-os-dev team-health[957]: MEMORY_USED=7.1%
+Des 12 13:05:12 vertex-os-dev team-health[957]: DISK_USED=61%
+Des 12 13:05:12 vertex-os-dev team-health[957]: UPTIME=10 seconds
+Des 12 13:05:12 vertex-os-dev team-health[957]: COMPILER=available
+Des 12 13:05:12 vertex-os-dev team-health[957]: VERTEX_READY
+Des 12 13:05:12 vertex-os-dev systemd[1]: Finished vertex-health.service - Vertex OS readiness and resource report.

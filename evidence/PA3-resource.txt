@@ -1,0 +1,7 @@
+400K	build/team-overlay
+               total        used        free      shared  buff/cache   available
+Mem:           7,6Gi       3,5Gi       318Mi        67Mi       3,8Gi       4,1Gi
+Swap:          4,0Gi          0B       4,0Gi
+8
+Sistem Berkas  Besar   Isi  Sisa Isi% Dipasang di
+/dev/sda2        25G   15G  9,2G  61% /

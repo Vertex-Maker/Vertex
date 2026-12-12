@@ -1,0 +1,5 @@
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*    users:(("firefox",pid=2522,fd=133))      
+udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*    users:(("avahi-daemon",pid=926,fd=12))   
+udp   UNCONN 0      0            0.0.0.0:34380      0.0.0.0:*    users:(("avahi-daemon",pid=926,fd=14))   
+udp   UNCONN 0      0               [::]:5353          [::]:*    users:(("avahi-daemon",pid=926,fd=13))   
+udp   UNCONN 0      0               [::]:49301         [::]:*    users:(("avahi-daemon",pid=926,fd=15))   
