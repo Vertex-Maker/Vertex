@@ -21,3 +21,10 @@ Boleh diubah pengguna:
 Kebijakan pengulangan: pembaruan produk hanya memperbarui default untuk akun baru. Akun lama dipertahankan; migrasi dilakukan manual dengan backup dan review.
 Identitas tim tetap terjaga karena launcher fitur, banner, dan nama produk menjadi default, sedangkan penyesuaian visual tidak mengubah identitas itu.
 Bukti kode: team-session memakai marker state profile-<profile_revision> (baris 14 sampai 15, 30) sehingga wallpaper pengguna tidak ditimpa tiap login. Menaikkan profile_revision akan menerapkan ulang default wallpaper dan harus dibahas dulu dampaknya.
+
+## Uji negatif recipe (PA3-06)
+Dijalankan di salinan repo (/tmp), repo asli tidak diubah. Semua keluar dengan exit 2.
+1. wallpaper.png dihapus sebelum prepare: ditolak, "Source belum tersedia: wallpaper.png".
+2. wallpaper.png diganti teks biasa: ditolak, "wallpaper.png bukan PNG".
+3. File overlay diubah setelah prepare: plan menolak, "Source berubah setelah prepare: etc/trpl-custom-os-release".
+Log lengkap: evidence/PA3-negatif-*.log.
