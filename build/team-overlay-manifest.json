@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "os_id": "vertex-os",
-  "build_id": "vertex-os-0.1.0-dev1",
+  "build_id": "vertex-os-1.0.0-rc1",
   "service": "vertex-health.service",
-  "root": "/home/vertex/trpl-customos-project/build/team-overlay",
+  "root": "/home/vertex/Vertex/build/team-overlay",
   "inputs": {
-    "configs/project.env": "163e711258a4af99798b358ac8dbfbfbfa47b0622d3b0561d6d82d1b47bd831b",
+    "configs/project.env": "3398143785e112c735eb7dc2de68ca6e4d1eaad9a039a0da3d04fc6f19315598",
     "branding/team-style.json": "13243a7a6c56d28732b397c09dd909933e8896029469029d0a5504540648f75b",
     "branding/desktop-profile.json": "6909bd9c514522a8478f148c2edff4ec1006611a9820ee2946f657a9eb6f0463",
     "tools/team-studio/recipe.py": "ac08c333072a413b2060c498eda501b3e8cf12e4db7caec6960e1576bc4dcd03",
@@ -81,7 +81,7 @@
     {
       "path": "etc/trpl-custom-os-release",
       "mode": 420,
-      "sha256": "331171483a1c5b475098cdfcf61822438f60e04bf7a7b0f24bf07ada60ccb379"
+      "sha256": "0302dc128a1fa441823519b26b126ed44d726bf12681cc0fd5b74633242ee6bf"
     },
     {
       "path": "etc/vertex-os/policy.txt",
@@ -131,7 +131,7 @@
     {
       "path": "usr/local/lib/vertex-os/ui.json",
       "mode": 420,
-      "sha256": "277fd913b491b664313e0e57b78bd7a33a9a5db36951a563e5390e173d2ce834"
+      "sha256": "9fca94280b3375324e880448703026bed9d83ba6734297a5695cba19f53bbaf3"
     },
     {
       "path": "usr/share/applications/vertex-os-center.desktop",
@@ -156,7 +156,7 @@
     {
       "path": "usr/share/backgrounds/vertex-os-wallpaper.png",
       "mode": 420,
-      "sha256": "b6d149aa657ed2e66b7934ef443e56dcda527634265cd87914be8f3eea769961"
+      "sha256": "985b90c12631a9492d2e160df0c0f127d368aaea0dcef854ac4551cd6d1ddc72"
     },
     {
       "path": "usr/share/pixmaps/vertex-os.svg",
@@ -181,12 +181,12 @@
     {
       "path": "usr/share/vertex-os/banner.txt",
       "mode": 420,
-      "sha256": "806cd2499ccd53bdc662c2b2ea4879f867960b9c6dac23da44997f9e047145c3"
+      "sha256": "ad7c5b170a88eb928b5b3368cd8bf7a7c82f952446d01e0aaac2bcaa9109e317"
     },
     {
       "path": "usr/share/vertex-os/guide.html",
       "mode": 420,
-      "sha256": "16f8c49f8a6e0e688c876c06cccd0534bf9d876e27dc31c8a1752c8a9265820e"
+      "sha256": "2c68f7a981c64dd9268d41adeb14e95d7f7116d1f9217a007678145ad4823ebb"
     },
     {
       "path": "usr/share/vertex-os/logo.svg",
@@ -196,7 +196,7 @@
     {
       "path": "usr/share/vertex-os/welcome.html",
       "mode": 420,
-      "sha256": "08449055f99440030c310fec2350d065457b62aabaaf87f27686fcb3fce83fce"
+      "sha256": "ccc2bb17dfaf8d0838dfeaca31a91b214c224f53602ec9cc6d806321f02ec049"
     },
     {
       "path": "var/lib/vertex-os/README",
